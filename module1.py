@@ -8,4 +8,4 @@ print(" a = ",coefdirecteur)
 ordonneOrigine = OrdonneA-(coefdirecteur*AbscisseA)
 print(" b = ",ordonneOrigine)
 
-print("y =",coefdirecteur," x + ", ordonneOrigine)
+print("y =",coefdirecteur," x + ", ordonneOrigine) 
