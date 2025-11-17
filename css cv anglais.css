@@ -1,0 +1,17 @@
+body{
+    background-color:  whitesmoke;
+    height: 100vh;
+    border: 200px;
+    position: relative;
+}
+#titre{
+    padding-top: 50px;
+    max-width: 50%;
+}
+
+#bandeau{
+    background-color: gray;
+    left: 10;
+    height: 100%;
+    width: 100px;
+}
